@@ -1,0 +1,16 @@
+Occupation,Occupation_Label,Sector
+Accountant,Accountant,Finance & Legal
+Architect,Architect,Science & Engineering
+Developer,Developer,Technology
+Doctor,Doctor,Healthcare
+Engineer,Engineer,Science & Engineering
+Entrepreneur,Entrepreneur,Business & Management
+Journalist,Journalist,Media & Creative
+Lawyer,Lawyer,Finance & Legal
+Manager,Manager,Business & Management
+Mechanic,Mechanic,Skilled Trades
+Media_Manager,Media Manager,Media & Creative
+Musician,Musician,Media & Creative
+Scientist,Scientist,Science & Engineering
+Teacher,Teacher,Education
+Writer,Writer,Media & Creative
